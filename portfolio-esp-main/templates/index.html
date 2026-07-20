@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="../static/css/style.css" />
+    <title>Portafolio</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="header__nav main-nav">
+        <ul class="main-nav__list main-list">
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#home">HOME</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#about">ABOUT</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#skills">MY SKILLS</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <!-- Vista previa -->
+      <section class="main__home home" id="home">
+        <h1 class="home__title">NAME SURNAME</h1>
+        <p class="home__subtitle">WEB-DEVELOPER, PYTHON PROGRAMMER</p>
+      </section>
+      <!-- Acerca de mí -->
+      <section class="main__about about" id="about">
+        <h2 class="about__title">ABOUT ME</h2>
+        <div class="about__info info-block">
+          <p class="info-block__text">
+           
+
+Hola, mi nombre es hernan placencia, tengo 12 años y vivo en Chillán, Chile.
+En mi tiempo libre me gusta jugar videojuegos. Mi asignatura favorita es Quimica.
+          </p>
+          <img
+            class="info-block__img"
+            src="data:image/webp;base64,UklGRhIDAABXRUJQVlA4IAYDAACwGACdASqrALQAPp1OpEwlpKQiJZToSLATiWVu3V92Hl+A1lbwG9x+DOZQN/1hfsvOJ6rNtF5gP179WbpAP6J/kutC9AD9gPTX/ZX4Zf2+9JxPPCTMbYe0z2me0z2mezZsrS8EQrv1X+BUc2SBiT693Bj+zQBnPAM/81J/vO44Zf4uhJ7RT5quDuukYymwQxlNa2bBxy0cuAwdetNWAA77X8e5xrZ9t62sAHHpWBbuQ1H9CGbYF/otuPfAMhDN2Eb3Qhm7CNGr/1f+r/1XAAD++M6iCEwACvymbg2olAAS9BZsmTjk1lUjI6Cp03fxqAvk7rMMN7WPrzPdP8aNyaypo703l3vDhdAYMce0l1wlfydxsOzQY9woF+VGeYffKRALFwFU+kMl12S2CUsPjlQHe4TAzybmmTI2OZ4XLvgvnFh32fVp3+Q0BjhLTjotxtZQL9IPNwuqpGYCS6roG28tNNUs2OhjC3LV5BCQglaP5xq0ReAmbxKOU6EZZqq6f8THqNwq/w09XnQYgV8hX1nR5IkTihixZTJRcV8BY5pKke33HLWZxCp1GWpZDYWfTmz59TYUhaSfDXcN6IlPjv/h04UrvDB3VnOQfy03iiYYb4XY0KPRPeovO5BJ3uA76EEHGJK+1Ee9WyQkI2EcOwHTAlsm+0o4V2AU/QwPMEwPCcnceYca+I2iBhiP2rVXXaCZ75Bshhk7tjIQTQ2jvb/xJz/KwDK53vwDLLCgFy8yv9mSb9OeJSDmXsZXoBkASB0EoDFu86frwpVBAp2a8/lEVkODNQqEits6weDPpGg/94Rt4WxTmj+F/tusnH9bRoYeNw/dgEdGlgFD6oOvtXrOI0u4kfxDGDEt6d9w4Z/Na/X8a/gVri9T8DOPLJzu2sKiHfqy+QxvGcG+gbI9yWLti4kxoIt+q+/k2vR+vFrFTIbabp5O5Ea0CIpDGvRp2+j0kptf7Mopynnr9x/0YsxdbfOzMMEl2jtymMSz0ujNr4klM/kU76tTJxwafxoBTKQAAAAAAAA="
+            alt="me"
+            width="250"
+            height="250"
+          />
+        </div>
+      </section>
+      <!-- Sección de competencias -->
+      <section class="main__skills skills" id="skills">
+        <h2 class="skills__title">MY SKILLS</h2>
+        <form action="/" method="POST">
+          <ul class="skills__list skills-list">
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/python.png"
+                alt="python"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">Skill info</span>
+              <input class="skill__button" type="submit" name="button_python" value="SHOW PROJECT">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/discord.png"
+                alt="discord"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">Skill info</span>
+              <input class="skill__button" type="submit" name="button_discord" value="SHOW PROJECT">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/html.png"
+                alt="html"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">Skill info</span>
+              <input class="skill__button" type="submit" name="button_html" value="SHOW PROJECT">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/db.webp"
+                alt="SQL"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">Skill info</span>
+              <input class="skill__button" type="submit" name="button_db" value="SHOW PROJECT">
+            </li>
+          </ul>
+        </form>
+        {% if button_python%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="../static/img/python-project.png" alt="project" width="500">
+              <a class="project__link" href="">Abierto en GitHub</a>
+          </div>
+        {% endif %}
+        {% if button_discord%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="../static/img/discord-project.png" alt="project" width="500">
+              <a class="project__link" href="">Abierto en GitHub</a>
+          </div>
+        {% endif %}
+        {% if button_html%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="../static/img/python-project.png" alt="project" width="500">
+              <a class="project__link" href="">Abierto en GitHub</a>
+          </div>
+        {% endif %}
+        {% if button_db%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="../static/img/image.png" alt="project" width="500">
+              <a class="project__link" href="">Abierto en GitHub</a>
+          </div>
+        {% endif %}
+      </section>
+      <!-- Formulario de contacto -->
+      <section class="main__feedback feedback" id="feedback">
+        <h2 class="feedback__title">FEEDBACK</h2>
+        <form action="" method="POST" class="feedback__form form">
+          <label for="email">
+            <input type="email" class="form__input" name="email" id="email" placeholder="Введите E-mail" required>
+          </label>
+          <label for="text">
+            <textarea name="text" class="form__input" id="text" cols="70" rows="10" required placeholder="Comment"></textarea>
+          </label>
+          <button class="form__button" type="submit">SEND</button>
+        </form>
+      </section>
+    </main>
+    <!-- Pie de página con enlaces a redes sociales -->
+    <footer>
+
+    </footer>
+  </body>
+</html>
